@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="er-sky" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B192C"/>
+      <stop offset="55%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <radialGradient id="er-tree" cx="62%" cy="32%" r="42%">
+      <stop offset="0%" stop-color="#FDE047" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#F59E0B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#102A43" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#er-sky)"/>
+  <rect width="1280" height="720" fill="url(#er-tree)"/>
+  <!-- Luminous sacred tree -->
+  <path d="M760 520 C755 370 765 245 785 135 C805 245 815 370 810 520 Z" fill="#FDE68A" opacity="0.9"/>
+  <ellipse cx="785" cy="175" rx="195" ry="125" fill="#FBBF24" opacity="0.28"/>
+  <ellipse cx="785" cy="155" rx="135" ry="90" fill="#FEF08A" opacity="0.45"/>
+  <!-- Craggy gothic cliffs -->
+  <path d="M0 720 L0 470 L180 420 L340 495 L530 445 L660 525 L900 480 L1120 430 L1280 480 L1280 720 Z" fill="#081523"/>
+  <path d="M160 430 L185 335 L210 430 Z" fill="#0E2238"/>
+  <path d="M215 445 L245 310 L275 445 Z" fill="#0B1B2D"/>
+  <!-- Lone knight silhouette -->
+  <path d="M365 495 L380 435 L402 435 L417 495 Z" fill="#050D17"/>
+  <circle cx="391" cy="420" r="14" fill="#050D17"/>
+  <path d="M402 440 L452 390 L457 394 L407 446 Z" fill="#CBD5E1"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="hk-bg" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071321"/>
+      <stop offset="55%" stop-color="#0F2942"/>
+      <stop offset="100%" stop-color="#173D63"/>
+    </linearGradient>
+    <radialGradient id="hk-glow" cx="50%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0F2942" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#hk-bg)"/>
+  <rect width="1280" height="720" fill="url(#hk-glow)"/>
+  <path d="M0 540 Q260 440 520 510 T1000 470 T1280 530 V720 H0 Z" fill="#081829"/>
+  <path d="M180 0 L240 240 L170 220 Z" fill="#0B2036" opacity="0.8"/>
+  <path d="M980 0 L1060 280 L940 240 Z" fill="#0B2036" opacity="0.85"/>
+  <path d="M510 520 V290 C510 215 770 215 770 290 V520 Z" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="4" fill="#0A1E33"/>
+  <circle cx="640" cy="360" r="88" fill="#60A5FA" fill-opacity="0.16"/>
+  <!-- Glowing mushrooms -->
+  <ellipse cx="320" cy="540" rx="48" ry="18" fill="#60A5FA" opacity="0.7"/>
+  <rect x="312" y="540" width="16" height="58" rx="6" fill="#93C5FD" opacity="0.5"/>
+  <ellipse cx="940" cy="525" rx="56" ry="20" fill="#3B82F6" opacity="0.7"/>
+  <rect x="931" y="525" width="18" height="65" rx="6" fill="#93C5FD" opacity="0.5"/>
+  <!-- Cloaked knight silhouette -->
+  <path d="M608 420 C600 375 612 340 640 340 C668 340 680 375 672 420 L688 530 L640 515 L592 530 Z" fill="#06101B"/>
+  <path d="M622 345 C612 315 618 292 630 282 L636 312 L644 312 L650 282 C662 292 668 315 658 345 Z" fill="#E2EEFF"/>
+  <ellipse cx="630" cy="330" rx="5" ry="7" fill="#06101B"/>
+  <ellipse cx="650" cy="330" rx="5" ry="7" fill="#06101B"/>
+  <path d="M675 435 L745 395 L748 401 L678 444 Z" fill="#BFDBFE"/>
+  <!-- Luminescent spores -->
+  <circle cx="420" cy="310" r="4" fill="#93C5FD" opacity="0.8"/>
+  <circle cx="470" cy="240" r="3" fill="#BFDBFE" opacity="0.7"/>
+  <circle cx="820" cy="280" r="5" fill="#60A5FA" opacity="0.8"/>
+  <circle cx="770" cy="200" r="3" fill="#DBEAFE" opacity="0.6"/>
+  <circle cx="260" cy="400" r="3" fill="#93C5FD" opacity="0.7"/>
+  <circle cx="1040" cy="360" r="4" fill="#60A5FA" opacity="0.6"/>
+</svg>

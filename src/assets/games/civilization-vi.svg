@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="civ-bg" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#102A43"/>
+      <stop offset="50%" stop-color="#1E40AF"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#civ-bg)"/>
+  <!-- Hexagonal strategy grid lines -->
+  <g stroke="#60A5FA" stroke-opacity="0.22" stroke-width="2">
+    <polygon points="320,160 400,115 480,160 480,250 400,295 320,250"/>
+    <polygon points="480,160 560,115 640,160 640,250 560,295 480,250"/>
+    <polygon points="640,160 720,115 800,160 800,250 720,295 640,250"/>
+    <polygon points="400,295 480,250 560,295 560,385 480,430 400,385"/>
+    <polygon points="560,295 640,250 720,295 720,385 640,430 560,385"/>
+    <polygon points="720,295 800,250 880,295 880,385 800,430 720,385"/>
+  </g>
+  <!-- Stylized globe arc & horizon -->
+  <ellipse cx="640" cy="690" rx="760" ry="260" fill="#1D4ED8" opacity="0.45"/>
+  <ellipse cx="640" cy="705" rx="680" ry="220" fill="#0B2038"/>
+  <!-- Ancient pyramid + classical dome + modern tower silhouette -->
+  <polygon points="240,515 370,355 500,515" fill="#F59E0B" opacity="0.85"/>
+  <rect x="550" y="380" width="180" height="135" fill="#93C5FD" opacity="0.85"/>
+  <path d="M565 380 C565 305 715 305 715 380 Z" fill="#DBEAFE" opacity="0.9"/>
+  <rect x="815" y="280" width="58" height="235" fill="#60A5FA" opacity="0.9"/>
+  <rect x="890" y="330" width="52" height="185" fill="#3B82F6" opacity="0.85"/>
+  <!-- Orbital compass ring -->
+  <circle cx="640" cy="250" r="170" stroke="#93C5FD" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="10 10"/>
+  <circle cx="640" cy="250" r="130" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="2"/>
+</svg>

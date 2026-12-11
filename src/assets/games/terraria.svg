@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="tr-sky" x1="0" y1="0" x2="0" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <linearGradient id="tr-earth" x1="0" y1="360" x2="0" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#0A1929"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="420" fill="url(#tr-sky)"/>
+  <circle cx="960" cy="135" r="56" fill="#FEF08A" opacity="0.9"/>
+  <!-- Floating sky island -->
+  <path d="M220 190 H460 L430 240 L350 285 L260 245 Z" fill="#1E3A5F"/>
+  <rect x="220" y="176" width="240" height="20" rx="4" fill="#10B981"/>
+  <rect x="295" y="120" width="22" height="56" fill="#78350F"/>
+  <circle cx="306" cy="105" r="42" fill="#059669"/>
+  <!-- Surface terrain -->
+  <rect y="360" width="1280" height="360" fill="url(#tr-earth)"/>
+  <path d="M0 360 H1280 V392 H0 Z" fill="#10B981"/>
+  <!-- Trees on surface -->
+  <rect x="130" y="260" width="24" height="100" fill="#78350F"/>
+  <circle cx="142" cy="240" r="55" fill="#047857"/>
+  <rect x="780" y="240" width="28" height="120" fill="#78350F"/>
+  <circle cx="794" cy="216" r="65" fill="#059669"/>
+  <!-- Timber watchtower -->
+  <rect x="520" y="250" width="110" height="110" fill="#334E68"/>
+  <polygon points="505,250 575,190 645,250" fill="#2563EB"/>
+  <rect x="560" y="295" width="30" height="65" fill="#0F2942"/>
+  <rect x="540" y="268" width="24" height="22" fill="#FDE047" opacity="0.85"/>
+  <!-- Underground glowing crystal cavern -->
+  <ellipse cx="640" cy="560" rx="440" ry="110" fill="#071320"/>
+  <polygon points="390,620 420,495 450,620" fill="#60A5FA" opacity="0.9"/>
+  <polygon points="435,620 458,530 482,620" fill="#93C5FD" opacity="0.85"/>
+  <polygon points="840,625 875,485 910,625" fill="#3B82F6" opacity="0.9"/>
+  <polygon points="620,635 645,535 670,635" fill="#BFDBFE" opacity="0.8"/>
+</svg>
